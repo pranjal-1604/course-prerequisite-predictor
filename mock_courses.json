@@ -1,0 +1,62 @@
+[
+  {
+    "id": "CS_101_PY",
+    "Title": "Introduction to Python Programming",
+    "Description": "A foundational course for all developers. Covers basic syntax, loops, and variables. This is a strict starting point for our software track.",
+    "DifficultyLevel": "Beginner"
+  },
+  {
+    "id": "CS_201_DSA",
+    "Title": "Data Structures & Algorithms in Python",
+    "Description": "Building on Introduction to Python Programming, this course dives into linked lists, trees, and Big O notation. Essential before moving to AI.",
+    "DifficultyLevel": "Intermediate"
+  },
+  {
+    "id": "AI_301_RAG",
+    "Title": "Advanced Retrieval Augmented Generation (RAG)",
+    "Description": "An advanced AI engineering course. Requires a solid grasp of Data Structures and Python. Focuses on vector databases and semantic search.",
+    "DifficultyLevel": "Advanced"
+  },
+  {
+    "id": "AI_302_AGENTS",
+    "Title": "Agentic Workflows and LangGraph",
+    "Description": "Advanced course following Advanced RAG. We explore autonomous agents and cyclic graphs. Students must understand RAG concepts first.",
+    "DifficultyLevel": "Advanced"
+  },
+  {
+    "id": "SOFT_101_REL",
+    "Title": "Building Business Relationships",
+    "Description": "Soft skills for engineers. Learn to manage stakeholders and teams. No technical prerequisites required.",
+    "DifficultyLevel": "Beginner"
+  },
+  {
+    "id": "DB_201_SQL",
+    "Title": "Relational Database Design (SQL)",
+    "Description": "Introduction to structured data. While not a prerequisite for Python, it is recommended before taking the Cloud Architect course.",
+    "DifficultyLevel": "Intermediate"
+  },
+  {
+    "id": "CLOUD_301_AZ",
+    "Title": "Azure Cloud Solutions Architect",
+    "Description": "Comprehensive cloud scaling. Best taken after learning Relational Database Design to understand persistence layers.",
+    "DifficultyLevel": "Advanced"
+  },
+  {
+    "id": "CS_202_WEB",
+    "Title": "Full-Stack Web Development",
+    "Description": "Uses Python syntax for the backend. Students should complete Introduction to Python Programming before starting this web track.",
+    "DifficultyLevel": "Intermediate"
+  },
+  {
+    "id": "AI_401_LLM_OPS",
+    "Title": "LLMOps: Deploying AI at Scale",
+    "Description": "The final capstone for AI Engineers. Integrates knowledge from Azure Cloud Solutions and Agentic Workflows.",
+    "DifficultyLevel": "Expert"
+  },
+  {
+    "id": "MATH_101_STATS",
+    "Title": "Statistics for Data Science",
+    "Description": "Foundational math concepts. Recommended for any student entering the AI or Data Structures tracks.",
+    "DifficultyLevel": "Beginner"
+  }
+]
